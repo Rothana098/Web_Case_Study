@@ -1,0 +1,9 @@
+let temperature = 25;
+let weather = temperature > 30 ? "Hot" : "Pleasant";
+console.log(weather);
+
+if (temperature > 30) {
+    console.log("Hot");
+} else {
+    console.log("Pleasant");
+}

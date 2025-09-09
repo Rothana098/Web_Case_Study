@@ -1,0 +1,10 @@
+let myName = "Rothana";
+const myAge = 35;
+var score = 100;
+myName = "Bob";
+let firstName;
+firstName = "John";
+console.log(myName);
+console.log(myAge);
+console.log(score);
+console.log(firstName);
